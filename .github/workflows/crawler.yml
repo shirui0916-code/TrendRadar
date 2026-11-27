@@ -1,4 +1,5 @@
-name: Get Hot News
+text
+0name: Get Hot News
 
 on:
   schedule:
